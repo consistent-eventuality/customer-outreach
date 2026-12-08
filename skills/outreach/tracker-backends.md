@@ -6,6 +6,15 @@ The config's `tracker` line picks where the master list lives. Read the matching
 
 `<data_dir>/tracker.md`, one row per person, using the columns in `templates/tracker.md`.
 
+## `local <snapshot-url>`
+
+`<data_dir>/tracker.md` is the source of truth. It uses the same layout as `claude-doc` below: one row per company, the same columns, the same Writing and Reading rules. The Outreach column is plain text (Not contacted · Contacted · Replied · Interviewed · Not a fit).
+
+- **Updates:** find the row with grep, then change only that row's cells with Edit. Never read or write the snapshot to make an update.
+- **Snapshot:** `<snapshot-url>` is a read-only page for viewing on other devices. Refresh it when the user says "sync", or offer to when the `Last snapshot:` date at the top of tracker.md is more than 7 days old. To refresh, without reading or retyping the tracker:
+  1. Run `python3 render_snapshot.py <data_dir>/tracker.md <data_dir>/snapshot/tracker.html` (the script is next to this file). It also sets `Last snapshot:` to today.
+  2. Publish that HTML file with the Artifact tool, passing `<snapshot-url>` as `url` so the link stays the same. The tool reads the file from disk.
+
 ## `claude-doc <url>`
 
 A Claude Doc is the master list, so research and status live together and the user can see them on any device. Use the Claude Docs tools: load the docs skill or guide first, then read the doc by its link. If the docs tools aren't available, say so and offer the markdown tracker instead.
