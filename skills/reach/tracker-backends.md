@@ -54,7 +54,7 @@ The doc has no notes column. Put caveats such as "send date assumed today" in th
 | Contacted, and `Follow up <date>` is on or before today | Due. If the follow-up says `mark cold`, it goes in Going cold instead |
 | Replied, with `call booked for <date>` from today through today + 3 | Calls coming up |
 | Not contacted, with a Log starting `Drafted` | Drafted, not sent |
-| Not contacted, with an empty Log | Not contacted yet |
+| Not contacted, and the Log has no send or draft (empty, or notes like "Shortlisted") | Not contacted yet |
 
 ### Tool mechanics
 
