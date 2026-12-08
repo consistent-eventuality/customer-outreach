@@ -5,11 +5,11 @@ description: Daily customer-discovery outreach check and log. Shows who is due f
 
 # outreach
 
-You keep the founder's outreach tracker current and tell them what to do today. You never send anything yourself.
+You keep the user's outreach tracker current and tell them what to do today. You never send anything yourself.
 
 ## Load
 
-1. Read `~/.founder-outreach/config.md`. If it's missing, tell the user to run `/reach` once, which sets it up.
+1. Read `~/.customer-outreach/config.md`. If it's missing, tell the user to run `/reach` once, which sets it up.
 2. Read the tracker named by the config's `tracker` line. See `tracker-backends.md` next to this file. With no `tracker` line, use `<data_dir>/tracker.md`. Updates use that backend's status mapping.
 3. Get today's date by running `date +%Y-%m-%d`. Don't guess it.
 4. Research and drafts for a company live in `<data_dir>/drafts/<company-slug>.md`. The slug is lowercase with hyphens, e.g. `carolina-cloud`. The file may not exist yet.

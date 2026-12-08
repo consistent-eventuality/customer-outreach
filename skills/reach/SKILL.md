@@ -1,17 +1,17 @@
 ---
 name: reach
-description: Research a company for customer discovery outreach. Finds the public evidence of the problem, the 1-3 people who feel it most, the best channel to reach each one, and drafts short messages in the founder's voice, then adds them to the outreach tracker. Use when the user says "reach <company>", "who should I talk to at X", or "draft outreach for X".
+description: Research a company for customer discovery outreach. Finds the public evidence of the problem, the 1-3 people who feel it most, the best channel to reach each one, and drafts short messages in the user's voice, then adds them to the outreach tracker. Use when the user says "reach <company>", "who should I talk to at X", or "draft outreach for X".
 ---
 
 # reach
 
-The user is a founder doing customer discovery. They want conversations, not sales. You research and draft; **the user sends every message themselves.** Never send, post, connect or contact anyone.
+The user is doing customer discovery. They want conversations, not sales. You research and draft; **the user sends every message themselves.** Never send, post, connect or contact anyone.
 
 Input: a company name or domain, plus optional context (why it's a target, a link to the post that flagged it).
 
 ## 0. Load setup
 
-1. Read the config at `~/.founder-outreach/config.md`. If it's missing, ask the user for the four fields in `templates/config.md` (in this plugin), write the file, then continue.
+1. Read the config at `~/.customer-outreach/config.md`. If it's missing, ask the user for the four fields in `templates/config.md` (in this plugin), write the file, then continue.
 2. Read the tracker named by the config's `tracker` line. See `tracker-backends.md` next to this file. With no `tracker` line, use `<data_dir>/tracker.md`, creating it from `templates/tracker.md` if it's missing.
    Also read `<data_dir>/voice.md` if it's present.
 3. Read the config's `network` (the people, employers, investors and communities the user actually knows) and `linkedin` (connected people, InMail yes or no). If either is missing, assume no ties, no connections and no InMail, and say so in the report.

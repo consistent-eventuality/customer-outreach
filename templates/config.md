@@ -1,7 +1,7 @@
-# founder-outreach config
-# Copy to ~/.founder-outreach/config.md and fill in. Keep it out of any public repo.
+# customer-outreach config
+# Copy to ~/.customer-outreach/config.md and fill in. Keep it out of any public repo.
 
-data_dir: ~/founder-outreach-data
+data_dir: ~/customer-outreach-data
 follow_up_days: 5
 background: <one line of credibility, e.g. "ran payments risk at Acme for 6 years">
 problem: <the problem you're doing discovery on, e.g. "free-trial and token abuse at AI companies">

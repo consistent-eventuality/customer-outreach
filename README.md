@@ -1,6 +1,6 @@
-# founder-outreach
+# customer-outreach
 
-Claude Code skills for founder customer discovery. Claude researches who to talk to and drafts messages in your voice. You send every message yourself, and Claude keeps the tracker current and nudges you about follow-ups.
+Claude Code skills for customer discovery: founders, PMs, researchers, anyone who needs real conversations with the people who have a problem. Claude researches who to talk to and drafts messages in your voice. You send every message yourself, and Claude keeps the tracker current and nudges you about follow-ups.
 
 It's built for about 20–50 careful conversations, not cold outreach at volume.
 
@@ -21,7 +21,7 @@ It's built for about 20–50 careful conversations, not cold outreach at volume.
 ## Setup
 
 1. Install it as a plugin, or copy `skills/*` into `~/.claude/skills/`.
-2. Run `/reach <company>` once. It asks for your config (background, problem, data folder) and writes `~/.founder-outreach/config.md`.
+2. Run `/reach <company>` once. It asks for your config (background, problem, data folder) and writes `~/.customer-outreach/config.md`.
 3. Optional: add `<data_dir>/voice.md` with a few messages you've actually sent and liked. Drafts will follow it.
 
 The tracker is a markdown file by default. To use a Claude Doc as the master list instead, set `tracker: claude-doc <url>` in the config (see `skills/reach/tracker-backends.md`).
