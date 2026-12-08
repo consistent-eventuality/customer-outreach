@@ -1,0 +1,4 @@
+# personal data never lives in this repo
+data/
+*.local.md
+.DS_Store
