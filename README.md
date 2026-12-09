@@ -9,7 +9,7 @@ It's built for about 20–50 careful conversations, not cold outreach at volume.
 | Skill | What it does |
 |---|---|
 | `/reach <company>` | Finds public evidence of the problem, the 1–3 people closest to it, and the best channel for each (LinkedIn, X, email or a warm intro). Drafts a first message and a follow-up, then adds the people to the tracker. |
-| `/outreach` | Shows who's due for a follow-up today (with drafts ready to paste), upcoming calls, and conversations going cold. Also logs plain-language updates such as "sent dana on linkedin" or "sam replied, call thursday." |
+| `/pipeline` | Shows who's due for a follow-up today (with drafts ready to paste), upcoming calls, and conversations going cold. Also logs plain-language updates such as "sent dana on linkedin" or "sam replied, call thursday." |
 
 ## Principles
 
@@ -35,5 +35,5 @@ voice.md            your style and example messages (optional)
 
 ## Limits
 
-- Claude can't read your LinkedIn or X inbox, so you have to report replies there with `/outreach`.
-- Nudges appear when you run `/outreach`. To get them on a schedule, point a scheduled task at the same tracker.
+- Claude can't read your LinkedIn or X inbox, so you have to report replies there with `/pipeline`.
+- Nudges appear when you run `/pipeline`. To get them on a schedule, point a scheduled task at the same tracker.

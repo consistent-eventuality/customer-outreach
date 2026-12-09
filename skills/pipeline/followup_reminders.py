@@ -110,7 +110,7 @@ def main():
     made = 0
     new = [r for r in rows if r[0] not in sent]
     if len(new) > 3:  # one grouped reminder instead of a flood
-        title = f"Outreach: {len(new)} follow-ups due, run /outreach"
+        title = f"Outreach: {len(new)} follow-ups due, run /pipeline"
         body = "; ".join(f"{n} ({x})" if x else n for _, n, _, x in new)
         if dry:
             print("would create:", title, "|", body)
@@ -122,7 +122,7 @@ def main():
         new = []
     for key, name, when, nxt in new:
         title = f"Follow up: {name}"
-        body = f"{'Next: ' + nxt + '. ' if nxt else ''}Due {when:%b} {when.day}. Log it with /outreach when done."
+        body = f"{'Next: ' + nxt + '. ' if nxt else ''}Due {when:%b} {when.day}. Log it with /pipeline when done."
         if dry:
             print("would create:", title, "|", body)
             continue

@@ -1,9 +1,9 @@
 ---
-name: outreach
-description: Daily customer-discovery outreach check and log. Shows who is due for a follow-up, what's drafted but not sent, and upcoming calls, with follow-up drafts ready to paste. Also updates the tracker from plain-language notes like "sent dana on linkedin", "sam replied, call thursday", "priya said no". Use when the user says "outreach", "who's due", "follow ups", or reports sending a message or getting a reply.
+name: pipeline
+description: Daily customer-discovery outreach check and log. Shows who is due for a follow-up, what's drafted but not sent, and upcoming calls, with follow-up drafts ready to paste. Also updates the tracker from plain-language notes like "sent dana on linkedin", "sam replied, call thursday", "priya said no". Use when the user says "pipeline", "outreach", "who's due", "follow ups", or reports sending a message or getting a reply.
 ---
 
-# outreach
+# pipeline
 
 You keep the user's outreach tracker current and tell them what to do today. You never send anything yourself.
 
