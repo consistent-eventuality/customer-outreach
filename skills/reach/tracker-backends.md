@@ -38,7 +38,7 @@ There is one row per company, in tables with these columns:
 
 | Event | Outreach | Log |
 |---|---|---|
-| drafted | Not contacted | `Drafted <Mon D>, see drafts/<company-slug>.md` |
+| drafted | Not contacted | `Drafted <Mon D>, see drafts/<company-slug>.md`. Keep a leading `Lane: <lane>.` if the Log has one, and replace a /candidate-gen `Found ...` note |
 | sent, or followed up | Contacted | append `<channel> <Mon D>`, then set `Follow up <Mon D>: <next channel>` |
 | replied | Replied | append `replied <Mon D>`, and remove the follow-up |
 | call booked | Replied | append `call booked for <Mon D>` |
@@ -52,9 +52,9 @@ The doc has no notes column. Put caveats such as "send date assumed today" in th
 | Doc shows | Daily-view bucket |
 |---|---|
 | Contacted, and `Follow up <date>` is on or before today | Due. If the follow-up says `mark cold`, it goes in Going cold instead |
-| Replied, and the Log ends with `Follow up <date>` on or before today (a reconnect they asked for, like "catch up in January") | Due |
+| Replied, and the last `Follow up <date>` in the Log is on or before today (a reconnect they asked for, like "catch up in January") | Due |
 | Replied, with `call booked for <date>` from today through today + 3 | Calls coming up |
-| Not contacted, with a Log starting `Drafted` | Drafted, not sent |
+| Not contacted, with `Drafted` in the Log (it may follow `Lane: <lane>.`) | Drafted, not sent |
 | Not contacted, and the Log has no send or draft (empty, or notes like "Shortlisted") | Not contacted yet |
 
 ### Tool mechanics
@@ -66,6 +66,6 @@ These were learned in testing:
   1. Create the doc with a title and a placeholder block.
   2. In a second batch, create the Outreach enum and the table together.
   A dropdown in the same call that creates the doc gets refused with `unresolved_lid`.
-- **Adding a company:** put it in a new row at the end of the first table. If the company already has a row in any table, update that row instead.
+- **Adding a company:** put it in a new row at the end of the first table after `## New candidates` that has the standard columns above (New candidates belongs to /candidate-gen). If the company already has a row in any table, update that row instead.
 - **Scope:** change only the cells of the rows you're updating.
 - **Write directly:** these are the user's own tracker updates, so write them as edits, not suggestions.

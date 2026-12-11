@@ -8,6 +8,7 @@ It's built for about 20–50 careful conversations, not cold outreach at volume.
 
 | Skill | What it does |
 |---|---|
+| `/candidate-gen <spec>` | Runs a saved search spec (who to find, the time window, which sources), opens and re-checks every source, and adds the top candidates to the tracker so `/pipeline` lists them. Copy `templates/spec.md` to target something new. |
 | `/reach <company>` | Finds public evidence of the problem, the 1–3 people closest to it, and the best channel for each (LinkedIn, X, email or a warm intro). Drafts a first message and a follow-up, then adds the people to the tracker. |
 | `/pipeline` | Shows who's due for a follow-up today (with drafts ready to paste), upcoming calls, and conversations going cold. Also logs plain-language updates such as "sent dana on linkedin" or "sam replied, call thursday." |
 

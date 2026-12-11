@@ -15,7 +15,7 @@ Input: a company name or domain, plus optional context (why it's a target, a lin
 2. Read the tracker named by the config's `tracker` line. See `tracker-backends.md` next to this file. With no `tracker` line, use `<data_dir>/tracker.md`, creating it from `templates/tracker.md` if it's missing.
    Also read `<data_dir>/voice.md` if it's present.
 3. Read the config's `network` (the people, employers, investors and communities the user actually knows) and `linkedin` (connected people, InMail yes or no). If either is missing, assume no ties, no connections and no InMail, and say so in the report.
-4. If the company or person is already in the tracker or in voice.md's approved messages, show what's there. Update the existing row rather than adding a duplicate, and fix anything wrong in it, such as a banned address.
+4. If the company or person is already in the tracker or in voice.md's approved messages, show what's there. Update the existing row rather than adding a duplicate, and fix anything wrong in it, such as a banned address. If the row is in the `## New candidates` table (from /candidate-gen), move it to the end of the first table after New candidates that has the standard columns when you save (on the claude-doc backend, leave it in place and only update its cells). Keep its `Lane:` prefix, replace the `Found ...` note with the drafted entry, and add `(via <spec>)` so you can see later which spec found it. If there's no standard table after New candidates, create one titled `## Companies`.
 
 ## 1. Evidence of the problem
 
