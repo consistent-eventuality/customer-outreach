@@ -37,13 +37,21 @@ Parse their note into tracker changes. Match people by first name or company.
 | skip X | status `skip`, follow_up blank, next blank |
 | mark X cold | status `cold`, follow_up blank, next blank |
 
+**Follow-up dates land on send days.** Every follow_up you compute (today + `follow_up_days`) follows these rules:
+- If it falls outside the config's `send_days` (default Mon-Fri), move it to the next send day.
+- If that day already has `max_follow_ups_per_day` (default 10) follow-ups due, use the next send day with room. Check this with the tracker's other follow-up dates.
+- Leave dates the user or the other person chose as they are: call dates, and reconnects they asked for, like "catch up in January".
+
 **Where "channel 2" comes from:** take it from the channel order in the drafts file. If there's no drafts file, pick the next channel the row shows a profile for: LinkedIn, X or email. If there isn't one, write "follow up on ?" and ask.
 
 Show the changed rows as a short diff, then write the tracker.
 
 ## Then the daily view
 
-Print the following, skipping any empty section:
+Print the following, skipping any empty section.
+
+**If today isn't a send day** (a weekend by default), open with one line that says so. Then list what's due as "due next <send day>", not as things to send now. Many people ignore work messages on weekends, and a Monday pile buries them. Email can be written now with scheduled send for the next send day's morning, in the recipient's time zone. Offer to move any follow-ups that already fall on non-send days, using the rules above.
+
 1. **Due today or overdue:** rows with status `sent` or `followed-up` whose follow_up is on or before today. Leave out rows whose next step is "mark cold", which go in section 5. For each, include:
    - the next channel
    - the follow-up draft from the drafts file, or a new one written in the user's voice (`<data_dir>/voice.md`, plus `/reach`'s draft defaults): shorter than the first message and with no guilt-tripping. You may add one new detail, but only from the row's notes, its evidence or the drafts file. Never make one up.

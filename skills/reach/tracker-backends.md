@@ -39,7 +39,7 @@ There is one row per company, in tables with these columns:
 | Event | Outreach | Log |
 |---|---|---|
 | drafted | Not contacted | `Drafted <Mon D>, see drafts/<company-slug>.md`. Keep a leading `Lane: <lane>.` if the Log has one, and replace a /candidate-gen `Found ...` note |
-| sent, or followed up | Contacted | append `<channel> <Mon D>`, then set `Follow up <Mon D>: <next channel>` |
+| sent, or followed up | Contacted | append `<channel> <Mon D>`, then set `Follow up <Mon D>: <next channel>`, with the date moved to a send day (see pipeline's "Follow-up dates land on send days") |
 | replied | Replied | append `replied <Mon D>`, and remove the follow-up |
 | call booked | Replied | append `call booked for <Mon D>` |
 | call done | Interviewed | append the one-line takeaway |
